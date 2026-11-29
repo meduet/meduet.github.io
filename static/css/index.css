@@ -18,8 +18,8 @@
 @media(max-width:1050px){.page-main .container.page-width{width:calc(81% - 51.84px);max-width:745.2px}}
 @media(max-width:700px){.page-main .container.page-width{width:calc(81% - 32.4px)}}
 @media(min-width:1408px){.page-main .container.page-width{max-width:1088.64px}}
-/* Stack result summaries before their unchanged numerals crowd narrower columns. */
-@media(max-width:500px){.result-highlights{grid-template-columns:1fr;gap:20px}.result-highlights article{display:grid;grid-template-columns:135px 1fr;align-items:center;column-gap:15px}.result-highlights article>strong{grid-row:1/3;margin:0}.result-highlights p{margin:0}}
+/* Give long method labels and result summaries room on narrow screens. */
+@media(max-width:500px){.method-grid{grid-template-columns:1fr}.method-tag{white-space:nowrap}.result-highlights{grid-template-columns:1fr;gap:20px}.result-highlights article{display:grid;grid-template-columns:135px 1fr;align-items:center;column-gap:15px}.result-highlights article>strong{grid-row:1/3;margin:0}.result-highlights p{margin:0}}
 @media(max-width:380px){.result-highlights article>strong{font-size:30px}}
 
 
